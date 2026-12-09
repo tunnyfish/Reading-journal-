@@ -106,3 +106,8 @@ header>div:first-child{flex:1;min-width:0}
 .favorite-empty{position:relative}
 .favorite-empty .season-tree{position:absolute;right:12px;top:15px;width:40px;height:40px}
 @media(max-width:350px){.quote-body{gap:8px}.quote-body .season-tree{width:46px;height:46px;flex-basis:46px}}
+
+/* 0.2.10: visual breathing room and hidden backup input */
+:root[data-season=winter] .quote-card .quote-body{margin-top:18px;min-height:64px}
+:root[data-season=winter] .quote-card .quote-body>.season-tree{align-self:center}
+#import[hidden]{display:none!important}

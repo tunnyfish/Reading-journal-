@@ -206,3 +206,18 @@ nav .symbol .motif{width:25px;height:25px}
 .photo-tag-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px;margin:8px 0}
 .photo-tag-options label{font-size:.8rem;font-weight:400}
 @media(max-width:350px){.moment-grid{gap:6px}.moment-tile{padding:6px}.moment-tile>.row{flex-wrap:wrap}.moment-paw{margin-left:auto}}
+
+/* 0.2.15 — unified favorites and airy gallery */
+.moment-grid.grid.single{grid-template-columns:minmax(0,1fr);justify-items:center}
+.moment-grid.grid.single>.moment-tile{width:100%;max-width:250px}
+.moment-grid.feed{grid-template-columns:minmax(0,1fr)}
+.moment-grid.feed>.moment-tile{width:100%;padding:12px}
+.moment-grid.feed .moment-caption{font-size:1rem}
+.moment-grid.feed .moment-tile small{font-size:.85rem}
+.moment-toolbar{margin:-4px 0 12px}
+.moment-modes{display:flex;gap:5px}
+.moment-modes button{display:grid;place-items:center;width:44px;height:44px;padding:8px}
+.moment-modes svg{width:22px;height:22px}
+.moment-modes button[aria-pressed=true]{color:var(--green);border-color:var(--green);background:var(--soft)}
+.favorite-section{margin:18px 0 9px;font-weight:500}
+.moment-tile .grow{overflow-wrap:anywhere}

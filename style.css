@@ -49,3 +49,18 @@
 :root:not([data-theme=dark]) .pawbtn[aria-pressed=true] .paw{fill-opacity:.86}
 .rating-heart{display:inline-block;width:.82em;height:.82em;vertical-align:-.025em;color:var(--bean)}
 :root[data-theme=dark] .rating-heart{color:#D99A56}
+
+/* 0.2.5 — translucent daylight surfaces, never fade text */
+:root:not([data-theme=dark]){--paper:rgba(255,255,255,.36);--soft:rgba(150,175,138,.12);--line:rgba(107,145,126,.24)}
+:root:not([data-theme=dark]) .card{background:rgba(255,255,255,.32);border-color:rgba(107,145,126,.22);box-shadow:0 2px 9px rgba(54,88,72,.025);-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px)}
+:root:not([data-theme=dark]) .card.soft{background:rgba(150,175,138,.13)}
+:root:not([data-theme=dark]) .stat{background:rgba(150,175,138,.10)}
+:root:not([data-theme=dark]) .stat:nth-child(3n+2){background:rgba(110,143,168,.09)}
+:root:not([data-theme=dark]) .stat:nth-child(3n){background:rgba(229,194,107,.10)}
+:root:not([data-theme=dark]) button:not(.primary):not(.quiet){background:rgba(255,255,255,.26)}
+:root:not([data-theme=dark]) nav{background:rgba(244,247,242,.78);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+:root:not([data-theme=dark]) nav button[aria-current=page]{background:rgba(150,175,138,.18)}
+:root:not([data-theme=dark]) .cover{background:rgba(110,143,168,.12)}
+:root:not([data-theme=dark]) dialog{background:#F6F8F4}
+:root:not([data-theme=dark]) .primary{color:white;background:#3E6955}
+@media(prefers-reduced-transparency:reduce){:root:not([data-theme=dark]) .card,:root:not([data-theme=dark]) nav{background:#F8FAF6;-webkit-backdrop-filter:none;backdrop-filter:none}}

@@ -111,3 +111,26 @@ header>div:first-child{flex:1;min-width:0}
 :root[data-season=winter] .quote-card .quote-body{margin-top:18px;min-height:64px}
 :root[data-season=winter] .quote-card .quote-body>.season-tree{align-self:center}
 #import[hidden]{display:none!important}
+
+/* 0.2.11 — favorite is an action, seasonal tree is decoration */
+.quote-card .quote-top{min-height:44px;margin-bottom:12px}
+.quote-card .quote-top>.season-tree{width:42px;height:42px;flex-basis:42px;margin-left:auto}
+.quote-card .quote-top>.season-tree .motif{opacity:.28}
+:root[data-theme=dark] .quote-card .quote-top>.season-tree .motif{opacity:.32}
+.quote-card .quote-body{margin-top:0;min-height:0;gap:12px}
+:root[data-season=winter] .quote-card .quote-body{margin-top:0;min-height:0}
+.quote-card .quote-source{display:block;overflow-wrap:anywhere}
+.quote-card .quote-source:empty{display:none}
+.quote-card .quote-copy .quote{margin-bottom:10px}
+.quote-card .quote-short .quote-copy{min-width:0;flex:1}
+.quote-card .quote-long{margin-top:6px}
+.quote-card .quote-favorite{flex:0 0 48px;width:48px;height:48px;min-width:48px;min-height:48px;padding:5px;margin-right:clamp(0px,7%,36px);border:1px solid #D4C498;background:#E5C26B20}
+:root:not([data-theme=dark]) .quote-card .quote-favorite{background:#E5C26B20;border-color:#D4C498}
+:root:not([data-theme=dark]) .quote-card .quote-favorite[aria-pressed=true]{background:#E5C26B55;border-color:#B79B59}
+:root[data-theme=dark] .quote-card .quote-favorite{background:#D99A5618;border-color:#A48050}
+:root[data-theme=dark] .quote-card .quote-favorite[aria-pressed=true]{background:#D99A5635;border-color:#D99A56}
+.quote-card .quote-favorite .paw{width:36px;height:36px}
+.quote-card .quote-actions{margin-top:8px}
+.favorite-hint{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:-5px 4px 12px}
+.favorite-hint button{min-width:44px;min-height:44px;padding:0;font-size:1.25rem}
+@media(max-width:350px){.quote-card .quote-favorite{margin-right:0}.quote-card .quote-short{gap:8px}}

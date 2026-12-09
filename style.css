@@ -26,3 +26,26 @@
 :root[data-season=none] .illustrated{padding-right:16px;text-align:center}
 :root[data-season=none] .illustrated>.motif,:root[data-season=none] .quote-decoration{display:none}
 @media(max-width:340px){.illustrated{padding-right:82px}.illustrated>.motif{width:58px;height:58px}}
+
+/* 0.2.4 — airy daylight, watercolor hints instead of a visible gradient */
+:root:not([data-theme=dark]){--bg:#F4F7F2;--paper:#FBFCF9;--soft:#E5EDE5;--line:#C9D8CD;--blue:#416783}
+:root:not([data-theme=dark]) body{background-color:#F4F7F2;background-image:radial-gradient(ellipse at 0% 0%,#F2DE9A19,transparent 40%),radial-gradient(ellipse at 100% 4%,#BFD7E81F,transparent 43%),radial-gradient(ellipse at 8% 88%,#CFE0D219,transparent 45%);background-attachment:fixed}
+:root:not([data-theme=dark]) .card{background:#FBFCF9F2;box-shadow:0 2px 10px rgba(54,88,72,.05)}
+:root:not([data-theme=dark]) .card.soft{background:#E5EDE5}
+:root:not([data-theme=dark]) .stat:nth-child(3n+2){background:#E7EFF2}
+:root:not([data-theme=dark]) .stat:nth-child(3n){background:#F3EFE2}
+:root:not([data-theme=dark]) .primary{background:#3E6955;border-color:#3E6955}
+:root:not([data-theme=dark]) .primary:active{background:#365C4A}
+:root:not([data-theme=dark]) nav{background:#F8FAF6}
+:root:not([data-theme=dark]) .motif{stroke-width:1.5}
+:root:not([data-theme=dark]) .illustrated>.motif{opacity:.18}
+:root:not([data-theme=dark]) .quote-decoration .motif{opacity:.14}
+:root:not([data-theme=dark]) .motif-book,:root:not([data-theme=dark]) .motif-car,:root:not([data-theme=dark]) .motif-football{color:#6E8FA8}
+:root:not([data-theme=dark]) .motif-summer,:root:not([data-theme=dark]) .motif-spring{color:#6F8E78}
+:root:not([data-theme=dark]) .motif-coffee,:root:not([data-theme=dark]) .motif-autumn{color:#C9A86B}
+:root:not([data-theme=dark]) .cover{background:#E3EDF1}
+:root:not([data-theme=dark]) .cover .motif{color:#6E8FA8;opacity:.55}
+:root:not([data-theme=dark]) #season{opacity:.8}
+:root:not([data-theme=dark]) .pawbtn[aria-pressed=true] .paw{fill-opacity:.86}
+.rating-heart{display:inline-block;width:.82em;height:.82em;vertical-align:-.025em;color:var(--bean)}
+:root[data-theme=dark] .rating-heart{color:#D99A56}

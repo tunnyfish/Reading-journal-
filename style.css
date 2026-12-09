@@ -321,9 +321,11 @@ nav .symbol .motif{width:25px;height:25px}
 
 /* 0.2.32 — reversible photo stamps and persistent date fields */
 .moment-frame{position:relative;display:block;overflow:hidden;border-radius:9px}
-.moment-stamp{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 7px;background:linear-gradient(transparent,rgba(18,25,23,.30));color:rgba(255,250,240,.78);font-size:.68rem;line-height:1.45;font-weight:300;letter-spacing:.035em;text-shadow:0 1px 3px rgba(0,0,0,.38);overflow-wrap:anywhere;pointer-events:none}
+.moment-stamp{position:absolute;left:0;bottom:0;max-width:88%;padding:10px 12px 7px 9px;background:radial-gradient(ellipse at left bottom,rgba(18,25,23,.30),transparent 76%);color:rgba(255,250,240,.78);font-size:.68rem;line-height:1.4;font-weight:300;letter-spacing:.035em;text-shadow:0 1px 3px rgba(0,0,0,.38);text-align:left;pointer-events:none}
+.moment-stamp-date,.moment-stamp-place{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.moment-stamp-place{font-size:.96em}
 .moment-detail>.moment-frame{margin-bottom:16px}
-.moment-detail .moment-stamp,.moment-grid.feed .moment-stamp{font-size:.85rem;padding:24px 12px 10px}
+.moment-detail .moment-stamp,.moment-grid.feed .moment-stamp{font-size:.85rem;padding:14px 16px 11px 12px}
 .photo-date-fields{border:0;padding:0;margin:0 0 12px;min-width:0}
 .photo-date-fields legend{font-size:.9rem;font-weight:600;margin-bottom:6px}
 .photo-date-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr) minmax(0,1.15fr);gap:6px}

@@ -235,3 +235,27 @@ nav .symbol .motif{width:25px;height:25px}
 :root[data-view=stats] .stat:last-child:nth-child(odd){grid-column:1/-1}
 :root[data-view=stats] .stat strong{font-weight:550}
 :root[data-view=stats] .muted{margin-top:12px}
+
+/* 0.2.17 — draft recovery, reversible deletion and queue sorting */
+.draft-panel{margin-bottom:16px}
+.draft-panel h2{margin-bottom:8px}
+.draft-panel .row{padding:8px 0;border-top:1px solid var(--line);gap:4px}
+.draft-panel .row:first-of-type{border-top:0}
+.draft-panel .grow{min-width:0;overflow-wrap:anywhere}
+.draft-panel strong,.draft-panel small{display:block}
+.draft-panel button{font-size:.8rem;padding:6px}
+.draft-status{display:block;min-height:1.4em;margin:9px 0 4px;color:var(--green)}
+.undo-panel{position:sticky;top:calc(env(safe-area-inset-top) + 5px);z-index:3;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 12px;margin:0 0 12px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.undo-panel small{flex:1}
+.undo-panel button{padding:5px 9px;min-height:44px}
+.undo-panel button[data-action=undoDelete]{color:var(--green);font-weight:600}
+.drag-handle{touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;flex:0 0 34px;min-width:34px;padding:5px;border-color:transparent;background:transparent!important;font-size:1.35rem;color:var(--green)}
+.drag-handle:active{cursor:grabbing}
+.queue-card{position:relative}
+.queue-card.dragging{opacity:.48}
+.queue-card.queue-drop-before::before,.queue-card.queue-drop-after::after{content:"";position:absolute;left:0;right:0;height:3px;border-radius:3px;background:var(--green)}
+.queue-card.queue-drop-before::before{top:-7px}
+.queue-card.queue-drop-after::after{bottom:-7px}
+.queue-number{font-size:.85rem;color:var(--blue)}
+.queue-card .row{gap:6px}
+@media(max-width:350px){.queue-card .row{gap:4px}.queue-card button.icon{min-width:38px;padding:4px}.drag-handle{flex-basis:27px;min-width:27px}.draft-panel button{padding:4px}}

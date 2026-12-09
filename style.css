@@ -318,3 +318,14 @@ nav .symbol .motif{width:25px;height:25px}
 .moment-tile .moment-location{line-height:1.4}
 .moment-tile .moment-book,.moment-tile .moment-tags{margin-top:4px;opacity:.82}
 .moment-detail .moment-book{margin-top:5px}
+
+/* 0.2.32 — reversible photo stamps and persistent date fields */
+.moment-frame{position:relative;display:block;overflow:hidden;border-radius:9px}
+.moment-stamp{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 7px;background:linear-gradient(transparent,rgba(18,25,23,.76));color:#fffaf0;font-size:.68rem;line-height:1.35;font-weight:500;text-shadow:0 1px 3px #000;overflow-wrap:anywhere;pointer-events:none}
+.moment-detail>.moment-frame{margin-bottom:16px}
+.moment-detail .moment-stamp,.moment-grid.feed .moment-stamp{font-size:.85rem;padding:24px 12px 10px}
+.photo-date-fields{border:0;padding:0;margin:0 0 12px;min-width:0}
+.photo-date-fields legend{font-size:.9rem;font-weight:600;margin-bottom:6px}
+.photo-date-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr) minmax(0,1.15fr);gap:6px}
+.photo-date-row label{font-size:.75rem;margin-bottom:0}
+.photo-date-row select{padding:9px 4px;min-width:0}

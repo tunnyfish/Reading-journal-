@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Литературный дневник",
+  "short_name": "Дневник",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F6EF",
+  "theme_color": "#365848",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -201,7 +201,7 @@ nav .symbol .motif{width:25px;height:25px}
 .preset-controls button{font-size:.85rem;padding:7px}
 .preset-controls button[aria-pressed=true]{border-color:var(--green);background:var(--soft);font-weight:650;color:var(--green)}
 .preset-warm{filter:sepia(.18) saturate(1.06) brightness(1.045)}
-.preset-cool{filter:sepia(.10) hue-rotate(170deg) saturate(.89) brightness(1.025)}
+.preset-cool{filter:saturate(.86) hue-rotate(-8deg) brightness(1.04) contrast(.97)}
 .preset-autumn{filter:sepia(.34) saturate(.87) contrast(1.06)}
 .photo-tag-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px;margin:8px 0}
 .photo-tag-options label{font-size:.8rem;font-weight:400}

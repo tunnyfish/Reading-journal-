@@ -110,7 +110,7 @@ header>div:first-child{flex:1;min-width:0}
 /* 0.2.10: visual breathing room and hidden backup input */
 :root[data-season=winter] .quote-card .quote-body{margin-top:18px;min-height:64px}
 :root[data-season=winter] .quote-card .quote-body>.season-tree{align-self:center}
-#import[hidden]{display:none!important}
+input[type=file][hidden]{display:none!important}
 
 /* 0.2.11 — favorite is an action, seasonal tree is decoration */
 .quote-card .quote-top{min-height:44px;margin-bottom:12px}

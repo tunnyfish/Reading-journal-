@@ -309,3 +309,6 @@ nav .symbol .motif{width:25px;height:25px}
 .queue-arrows{display:flex;flex-direction:column;gap:5px;flex:none}
 .queue-card .queue-actions{margin-top:12px}
 @media(max-width:350px){.queue-card .queue-top{gap:4px}.queue-top .cover{width:46px;height:67px}.queue-card .queue-arrows .icon{min-width:38px}}
+
+/* 0.2.29 — quieter reading queue */
+.queue-top .grow .queue-position{font-size:.72rem;font-weight:400;opacity:.75;line-height:1.3}

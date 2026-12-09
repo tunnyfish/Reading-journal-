@@ -287,3 +287,16 @@ nav .symbol .motif{width:25px;height:25px}
 .wishlist-mark{width:24px;height:24px;color:var(--paw);flex:none}
 .wishlist-link{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);margin-top:10px;padding-top:10px;font-size:.9rem;color:var(--green)}
 .wishlist-link svg{width:20px;height:20px}
+
+/* 0.2.26 — private gift welcome */
+:root[data-view=gift] nav{display:none}
+:root[data-view=gift] .shell{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+:root[data-view=gift] header,:root[data-view=gift] #season{display:none}
+.gift-card{max-width:480px;margin:10px auto 20px;padding:22px 20px;text-align:center}
+.gift-logo{display:block;width:min(180px,55vw);height:auto;margin:0 auto 18px;border-radius:24px}
+.gift-card h2{font-size:1.55rem;font-weight:550;color:var(--green);margin-bottom:22px}
+.gift-letter{text-align:left;line-height:1.65}
+.gift-letter p{margin:0 0 16px;white-space:pre-wrap}
+.gift-signature{text-align:right;margin:22px 0 8px;font-weight:550}
+.gift-approval{text-align:right;color:var(--blue);font-size:.88rem;margin-bottom:24px}
+.gift-card .primary{margin-top:10px}

@@ -300,3 +300,12 @@ nav .symbol .motif{width:25px;height:25px}
 .gift-signature{text-align:right;margin:22px 0 8px;font-weight:550}
 .gift-approval{text-align:right;color:var(--blue);font-size:.88rem;margin-bottom:24px}
 .gift-card .primary{margin-top:10px}
+
+/* 0.2.28 — restore covers in reading queue */
+.queue-card .queue-top{align-items:center;gap:7px}
+.queue-top .cover{width:58px;height:84px}
+.queue-top .grow h3{margin:3px 0 5px;line-height:1.3}
+.queue-top .grow small{display:block;line-height:1.35}
+.queue-arrows{display:flex;flex-direction:column;gap:5px;flex:none}
+.queue-card .queue-actions{margin-top:12px}
+@media(max-width:350px){.queue-card .queue-top{gap:4px}.queue-top .cover{width:46px;height:67px}.queue-card .queue-arrows .icon{min-width:38px}}

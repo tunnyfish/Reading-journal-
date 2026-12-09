@@ -29,7 +29,7 @@
 
 /* 0.2.4 — airy daylight, watercolor hints instead of a visible gradient */
 :root:not([data-theme=dark]){--bg:#F4F7F2;--paper:#FBFCF9;--soft:#E5EDE5;--line:#C9D8CD;--blue:#416783}
-:root:not([data-theme=dark]) body{background-color:#F4F7F2;background-image:radial-gradient(ellipse at 0% 0%,#F2DE9A19,transparent 40%),radial-gradient(ellipse at 100% 4%,#BFD7E81F,transparent 43%),radial-gradient(ellipse at 8% 88%,#CFE0D219,transparent 45%);background-attachment:fixed}
+:root:not([data-theme=dark]) body{background-color:#EAF1E8;background-image:radial-gradient(ellipse at 0% 0%,rgba(229,194,107,.10),transparent 34%),radial-gradient(ellipse at 100% 4%,rgba(110,143,168,.12),transparent 42%),radial-gradient(ellipse at 8% 88%,rgba(150,175,138,.12),transparent 50%);background-attachment:scroll;min-height:100dvh}
 :root:not([data-theme=dark]) .card{background:#FBFCF9F2;box-shadow:0 2px 10px rgba(54,88,72,.05)}
 :root:not([data-theme=dark]) .card.soft{background:#E5EDE5}
 :root:not([data-theme=dark]) .stat:nth-child(3n+2){background:#E7EFF2}
@@ -259,3 +259,9 @@ nav .symbol .motif{width:25px;height:25px}
 .queue-number{font-size:.85rem;color:var(--blue)}
 .queue-card .row{gap:6px}
 @media(max-width:350px){.queue-card .row{gap:4px}.queue-card button.icon{min-width:38px;padding:4px}.drag-handle{flex-basis:27px;min-width:27px}.draft-panel button{padding:4px}}
+
+/* 0.2.18 — light palette, including iOS canvas and safe areas */
+:root:not([data-theme=dark]){--bg:#EAF1E8;background-color:var(--bg)}
+:root:not([data-theme=dark]) nav{background:rgba(234,241,232,.88)}
+:root:not([data-theme=dark]) dialog{background:#EEF4EC}
+@media(prefers-reduced-transparency:reduce){:root:not([data-theme=dark]) .card,:root:not([data-theme=dark]) nav{background:#F0F5EE}}

@@ -221,3 +221,17 @@ nav .symbol .motif{width:25px;height:25px}
 .moment-modes button[aria-pressed=true]{color:var(--green);border-color:var(--green);background:var(--soft)}
 .favorite-section{margin:18px 0 9px;font-weight:500}
 .moment-tile .grow{overflow-wrap:anywhere}
+
+/* 0.2.16 — reading history and period statistics */
+.reading-history h2{margin-bottom:10px}
+.reading-session{padding:12px 0;border-top:1px solid var(--line)}
+.reading-session:first-of-type{border-top:0;padding-top:0}
+.reading-session:last-child{padding-bottom:0}
+.reading-session small{display:block;line-height:1.65}
+.reading-session .row{gap:8px;align-items:center}
+.reading-session strong{font-weight:550}
+.reading-session button{padding:5px 10px;flex-shrink:0}
+:root[data-view=stats] .stats{margin:16px 0}
+:root[data-view=stats] .stat:last-child:nth-child(odd){grid-column:1/-1}
+:root[data-view=stats] .stat strong{font-weight:550}
+:root[data-view=stats] .muted{margin-top:12px}

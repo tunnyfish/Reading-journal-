@@ -273,3 +273,6 @@ nav .symbol .motif{width:25px;height:25px}
 :root[data-theme=dark]:is([data-season=spring],[data-season=summer],[data-season=autumn]) .season-tree .motif{opacity:.65}
 :root:not([data-theme=dark]) .illustrated>.motif:is(.motif-spring-bare,.motif-summer-bare,.motif-autumn-bare){color:#6F8E78;opacity:.48}
 :root[data-theme=dark] .illustrated>.motif:is(.motif-spring-bare,.motif-summer-bare,.motif-autumn-bare){color:#A8C4A1;opacity:.48}
+
+/* 0.2.20 — move seasonal strip below iOS status area in light theme */
+:root:not([data-theme=dark]):not([data-season=none]) #season{margin-top:16px}

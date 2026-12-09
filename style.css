@@ -273,3 +273,17 @@ nav .symbol .motif{width:25px;height:25px}
 :root[data-theme=dark]:is([data-season=spring],[data-season=summer],[data-season=autumn]) .season-tree .motif{opacity:.65}
 :root:not([data-theme=dark]) .illustrated>.motif:is(.motif-spring-bare,.motif-summer-bare,.motif-autumn-bare){color:#6F8E78;opacity:.48}
 :root[data-theme=dark] .illustrated>.motif:is(.motif-spring-bare,.motif-summer-bare,.motif-autumn-bare){color:#A8C4A1;opacity:.48}
+
+/* 0.2.24 — book wishes shortcut */
+.wishlist-home{margin:18px 0}
+.wishlist-home .subsection{margin-bottom:4px}
+.wishlist-intro{margin-bottom:10px}
+.wishlist-shortcut{display:block;width:100%;text-align:left;padding:14px 16px}
+.wishlist-summary{gap:12px}
+.wishlist-book{width:52px;height:62px;flex:none;color:var(--green)}
+.wishlist-copy{display:block}
+.wishlist-copy strong{display:block;font-size:1.35rem;font-weight:550;color:var(--green)}
+.wishlist-copy small{display:block}
+.wishlist-mark{width:24px;height:24px;color:var(--paw);flex:none}
+.wishlist-link{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);margin-top:10px;padding-top:10px;font-size:.9rem;color:var(--green)}
+.wishlist-link svg{width:20px;height:20px}

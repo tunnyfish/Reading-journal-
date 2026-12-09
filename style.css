@@ -265,3 +265,11 @@ nav .symbol .motif{width:25px;height:25px}
 :root:not([data-theme=dark]) nav{background:rgba(234,241,232,.88)}
 :root:not([data-theme=dark]) dialog{background:#EEF4EC}
 @media(prefers-reduced-transparency:reduce){:root:not([data-theme=dark]) .card,:root:not([data-theme=dark]) nav{background:#F0F5EE}}
+
+/* 0.2.19 — seasonal transformations */
+:root{--flower-line:#C18C98;--flower-fill:#E7BBCB42;--mushroom-line:#A8815E;--mushroom-stem:#F0E2C9;--mushroom-cap:#B38A5C88;--leaf-gold:#BA964F}
+:root[data-theme=dark]{--flower-line:#E4AFB8;--flower-fill:#E4AFB81A;--mushroom-line:#D1B08D;--mushroom-stem:#B9A48A33;--mushroom-cap:#AB805D66;--leaf-gold:#E3B96C}
+:root:is([data-season=spring],[data-season=summer],[data-season=autumn]) .season-tree .motif{opacity:.62}
+:root[data-theme=dark]:is([data-season=spring],[data-season=summer],[data-season=autumn]) .season-tree .motif{opacity:.65}
+:root:not([data-theme=dark]) .illustrated>.motif:is(.motif-spring-bare,.motif-summer-bare,.motif-autumn-bare){color:#6F8E78;opacity:.48}
+:root[data-theme=dark] .illustrated>.motif:is(.motif-spring-bare,.motif-summer-bare,.motif-autumn-bare){color:#A8C4A1;opacity:.48}

@@ -329,3 +329,12 @@ nav .symbol .motif{width:25px;height:25px}
 .photo-date-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr) minmax(0,1.15fr);gap:6px}
 .photo-date-row label{font-size:.75rem;margin-bottom:0}
 .photo-date-row select{padding:9px 4px;min-width:0}
+
+/* 0.2.33 — optional ISBN tools */
+.isbn-panel{border:1px solid var(--line);border-radius:14px;margin:0 0 16px;padding:11px 12px}
+.isbn-panel summary{cursor:pointer;color:var(--green);font-weight:600;padding:4px 0}
+.isbn-panel[open] summary{margin-bottom:10px}
+.isbn-panel .row{gap:6px}
+.isbn-panel button{font-size:.85rem;padding:7px 10px}
+.isbn-panel #isbnStatus{margin:8px 0 0}
+.isbn-panel #isbnStatus:empty{display:none}

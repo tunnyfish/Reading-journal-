@@ -312,3 +312,9 @@ nav .symbol .motif{width:25px;height:25px}
 
 /* 0.2.29 — quieter reading queue */
 .queue-top .grow .queue-position{font-size:.72rem;font-weight:400;opacity:.75;line-height:1.3}
+
+/* 0.2.31 — photo memory metadata */
+.moment-location,.moment-book,.moment-tags{display:block;overflow-wrap:anywhere}
+.moment-tile .moment-location{line-height:1.4}
+.moment-tile .moment-book,.moment-tile .moment-tags{margin-top:4px;opacity:.82}
+.moment-detail .moment-book{margin-top:5px}

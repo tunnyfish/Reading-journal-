@@ -353,3 +353,9 @@ nav .symbol .motif{width:25px;height:25px}
 .gallery-send{margin:15px 0 10px}
 .postcard-card .moment-image,.postcard-card .moment-frame{margin-bottom:14px}
 @media(max-width:350px){.gallery-share-links button{padding:4px;font-size:.74rem}.gallery-share-links{flex-wrap:wrap}}
+
+/* 0.2.38 — visible gallery exchange actions */
+.gallery-exchange{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:9px 0 15px}
+.gallery-exchange button{font-size:.88rem;padding:8px 5px;color:var(--green);border-color:var(--line);background:var(--paper)}
+.gallery-send{margin:8px 0 14px}
+.gallery-send .quiet{width:100%}

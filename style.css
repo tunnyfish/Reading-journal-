@@ -386,3 +386,6 @@ nav .symbol .motif{width:25px;height:25px}
 
 /* 0.2.50 — local photo-to-quote recognition */
 .quote-ocr{padding:12px;border:1px solid var(--line);border-radius:14px;margin:12px 0}.quote-ocr h3{margin:0 0 8px}.quote-ocr>small,.quote-ocr #ocrResult>small{display:block;margin:7px 0}.quote-ocr #ocrStatus{font-size:.85rem;margin:6px 0}.quote-ocr #ocrImage{display:block;max-height:160px;max-width:100%;object-fit:contain;margin:8px auto;border-radius:8px}.quote-ocr textarea{min-height:145px;resize:vertical}.quote-ocr [hidden]{display:none!important}.quote-ocr .row{gap:6px}.quote-ocr .row button{font-size:.85rem}
+
+/* 0.2.51 — OCR crop and language */
+#ocrCropPreview{display:block;width:100%;max-height:420px;object-fit:contain;background:#142823;border-radius:9px;margin:10px auto}#ocrCropPanel .study-slider-grid{margin:8px 0}#ocrCropPanel>button.primary{margin-top:8px;width:100%}#ocrCropPanel label{font-size:.85rem}#ocrCropPanel>p{font-size:.86rem}

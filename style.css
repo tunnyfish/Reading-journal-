@@ -362,3 +362,6 @@ nav .symbol .motif{width:25px;height:25px}
 
 /* 0.2.39 — independent book discoveries */
 .study-home{margin-top:16px}.study-shortcut .wishlist-book{flex:none}.study-list{margin-top:14px}.study-card .study-top{align-items:center}.study-card .study-note{white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;color:var(--ink);font-size:.92rem}.study-actions{margin-top:12px;gap:6px}.study-actions button{font-size:.86rem;padding:7px 9px}.study-top h3{margin:0 0 5px}
+
+/* 0.2.40 — local study cover editor */
+#studyEditEntry[hidden],#studyPhotoEditor[hidden]{display:none!important}.study-photo-editor{border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0 16px;background:var(--paper)}.study-photo-editor canvas{display:block;max-width:100%;max-height:44dvh;width:auto;height:auto;margin:10px auto;border-radius:7px}.study-photo-editor .row{margin:8px 0;gap:5px}.study-photo-editor .row button{font-size:.85rem;padding:7px 9px}.study-slider-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;margin:12px 0}.study-slider-grid label{font-size:.82rem;display:block;margin:0}.study-slider-grid output{float:right;color:var(--blue)}.study-slider-grid input[type=range]{display:block;width:100%;min-width:0;padding:0;accent-color:#739477;margin:6px 0 0}.study-photo-editor h3{margin-bottom:5px}

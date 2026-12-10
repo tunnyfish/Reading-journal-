@@ -377,3 +377,6 @@ nav .symbol .motif{width:25px;height:25px}
 
 /* 0.2.46 — song quotations */
 .quote-song-choice{margin-bottom:12px;padding:10px 12px;background:var(--soft);border-radius:11px}.quote-song-choice label{margin-bottom:2px}.quote-song-choice small{display:block}.quote-tags{display:flex;gap:6px;flex-wrap:wrap}#fields label[hidden],#quoteSongNote[hidden]{display:none!important}.quote-type-filters{margin-bottom:12px}
+
+/* 0.2.47 — reading percentage */
+.book-progress-caption{display:flex;justify-content:space-between;align-items:baseline;gap:4px;flex-wrap:wrap}.book-progress-percent{color:var(--green);font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap}

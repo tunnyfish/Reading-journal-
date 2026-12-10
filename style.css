@@ -359,3 +359,6 @@ nav .symbol .motif{width:25px;height:25px}
 .gallery-exchange button{font-size:.88rem;padding:8px 5px;color:var(--green);border-color:var(--line);background:var(--paper)}
 .gallery-send{margin:8px 0 14px}
 .gallery-send .quiet{width:100%}
+
+/* 0.2.39 — independent book discoveries */
+.study-home{margin-top:16px}.study-shortcut .wishlist-book{flex:none}.study-list{margin-top:14px}.study-card .study-top{align-items:center}.study-card .study-note{white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;color:var(--ink);font-size:.92rem}.study-actions{margin-top:12px;gap:6px}.study-actions button{font-size:.86rem;padding:7px 9px}.study-top h3{margin:0 0 5px}

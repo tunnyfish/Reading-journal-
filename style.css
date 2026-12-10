@@ -396,3 +396,6 @@ nav .symbol .motif{width:25px;height:25px}
 
 /* 0.2.54 — seasonal archive */
 .season-filter{margin:12px 0;padding:12px 14px;background:var(--paper);border:1px solid var(--line);border-radius:14px}.season-filter label{display:block;font-size:.85rem;color:var(--blue)}.season-filter select{display:block;width:100%;margin:4px 0 0}.season-filter .season-tree{display:block;flex:0 0 55px;width:55px;height:55px}.season-filter .season-tree svg{width:100%;height:100%}.season-filter>small{display:block;margin-top:5px}
+
+/* 0.2.55 — quiet winter, separate from calendar archive */
+:root{--winter-snow:#83A7B8}:root[data-theme=dark]{--winter-snow:#D5E4EB}.motif-winter-quiet-bare,.motif-winter-quiet-dressed{color:var(--green)}:root[data-season=winter-quiet] .season-tree .motif{opacity:.62}:root[data-theme=dark][data-season=winter-quiet] .season-tree .motif{opacity:.65}:root[data-season=winter-quiet] .quote-decoration.nonwinter{display:none}

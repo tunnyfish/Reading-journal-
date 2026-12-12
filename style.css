@@ -420,3 +420,32 @@ nav .symbol .motif{width:25px;height:25px}
 :root:not([data-theme=dark]) .award-illustration [fill="#D6C8AE12"],:root:not([data-theme=dark]) .award-illustration [fill="#D6C8AE0E"],:root:not([data-theme=dark]) .award-illustration [fill="#D6C8AE0F"]{fill:#92B19924}
 :root:not([data-theme=dark]) .award-illustration [fill="#AFC1A7"]{fill:#789A7B}
 :root:not([data-theme=dark]) .award-illustration [fill="#DDB96D"]{fill:#D1AE62;stroke:#987333}
+
+/* 0.2.60 — twilight: muted, non-inverted evening palette */
+:root[data-theme=twilight]{color-scheme:light;--bg:#C3CCC5;--paper:#D5DDD6;--ink:#283A32;--green:#355447;--soft:#BFCBC2;--blue:#405650;--accent:#8B956C;--paw:#74613F;--line:#95A79B;--bean:#917B5C;--flower-line:#996F7A;--flower-fill:#C9A3AF55;--mushroom-line:#826A50;--mushroom-stem:#D7CFBA;--mushroom-cap:#A48A6866;--leaf-gold:#8A7041;--winter-snow:#557783;background-color:var(--bg)}
+:root[data-theme=twilight] body{background:var(--bg);background-image:none}
+:root[data-theme=twilight] .card{background:var(--paper);border-color:var(--line);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+:root[data-theme=twilight] .card.soft,:root[data-theme=twilight] .stat,:root[data-theme=twilight] .stat:nth-child(n){background:var(--soft)}
+:root[data-theme=twilight] button:not(.primary):not(.quiet):where(:not(.award-card):not(.award-home-card)){background:var(--paper)}
+:root[data-theme=twilight] button.primary,:root[data-theme=twilight] .primary{background:#A8BBAA;color:var(--ink);border-color:#829787}
+:root[data-theme=twilight] .primary:active{background:#9EAF9F}
+:root[data-theme=twilight] nav{background:#C9D3CA;-webkit-backdrop-filter:none;backdrop-filter:none}
+:root[data-theme=twilight] nav button[aria-current=page]{background:#AEBFB1;color:var(--ink)}
+:root[data-theme=twilight] dialog{background:var(--paper)}
+:root[data-theme=twilight] input,:root[data-theme=twilight] textarea,:root[data-theme=twilight] select{background:#CED8CF;color:var(--ink)}
+:root[data-theme=twilight] .cover{background:#B8C8C3}
+:root[data-theme=twilight] .bar i{background:#788E72}
+:root[data-theme=twilight] .quote-card .quote-favorite,:root[data-theme=twilight] .moment-paw{background:#C9CBB8;border-color:#9D9879}
+:root[data-theme=twilight] .quote-card .quote-favorite[aria-pressed=true],:root[data-theme=twilight] .moment-paw[aria-pressed=true]{background:#BFC1A5;border-color:#827950}
+:root[data-theme=twilight] .award-card{background:#C9D8C9;border-color:#8EA491;box-shadow:none}
+:root[data-theme=twilight] .award-home-card{background:#C9D8C9;border-color:#8EA491;box-shadow:none}
+:root[data-theme=twilight] .award-card .award-illustration,:root[data-theme=twilight] .award-home-card .award-illustration{color:#46674F}
+:root[data-theme=twilight] .award-card.award-gold{border-color:#A18B56}
+:root[data-theme=twilight] .award-illustration [fill="#193C33"]{fill:#C9D8C9}
+:root[data-theme=twilight] .anthology-cover{background:#C9D8C9;color:#304E3D}
+:root[data-theme=twilight] .anthology-cover svg,:root[data-theme=twilight] .anthology-cover small,:root[data-theme=twilight] .anthology-cover p{color:#405F4B}
+:root[data-theme=twilight] .anthology-cover:before{border-color:#8EA491}
+:root[data-theme=twilight] .anthology-paper{background:#D5DDD6}
+:root[data-theme=twilight] #season{opacity:.68}
+:root[data-theme=twilight] #toast{background:#A8BBAA;color:var(--ink);border:1px solid #829787}
+@media print{:root[data-theme=twilight] .anthology-cover{background:#193C33;color:#E4D8C2}:root[data-theme=twilight] .anthology-cover svg,:root[data-theme=twilight] .anthology-cover p{color:#D6C8AE}:root[data-theme=twilight] .anthology-cover small{color:#AFC1A7}:root[data-theme=twilight] .anthology-cover:before{border-color:#D6C8AE80}}

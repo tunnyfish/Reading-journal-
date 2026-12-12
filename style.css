@@ -399,3 +399,24 @@ nav .symbol .motif{width:25px;height:25px}
 
 /* 0.2.55 — quiet winter, separate from calendar archive */
 :root{--winter-snow:#83A7B8}:root[data-theme=dark]{--winter-snow:#D5E4EB}.motif-winter-quiet-bare,.motif-winter-quiet-dressed{color:var(--green)}:root[data-season=winter-quiet] .season-tree .motif{opacity:.62}:root[data-theme=dark][data-season=winter-quiet] .season-tree .motif{opacity:.65}:root[data-season=winter-quiet] .quote-decoration.nonwinter{display:none}
+
+/* 0.2.59 — Mojito: light-theme awards only */
+:root:not([data-theme=dark]) .award-card{background:radial-gradient(ellipse at 50% 30%,#EFF4E5 0%,#E1EDDC 60%,#D5E5D2 100%);border-color:#9BB69C;color:#466C53!important;box-shadow:0 3px 10px #395A4114}
+:root:not([data-theme=dark]) .award-card::before{border-color:#9BB69C80}
+:root:not([data-theme=dark]) .award-card .award-illustration,:root:not([data-theme=dark]) .award-home-card .award-illustration{color:#52765B}
+:root:not([data-theme=dark]) .award-title{color:#304E3D}
+:root:not([data-theme=dark]) .award-number,:root:not([data-theme=dark]) .award-date{color:#46634F}
+:root:not([data-theme=dark]) .award-caption{color:#405F4B}
+:root:not([data-theme=dark]) .award-date{border-top-color:#9BB69C66}
+:root:not([data-theme=dark]) .award-card.award-gold{border-color:#B39657}
+:root:not([data-theme=dark]) .award-gold::before{border-color:#B3965780}
+:root:not([data-theme=dark]) .award-gold .award-title,:root:not([data-theme=dark]) .award-gold .award-number{color:#795923}
+:root:not([data-theme=dark]) .award-home-card{background:linear-gradient(135deg,#EAF2E1,#D5E5D2);border-color:#9BB69C;color:#304E3D!important}
+:root:not([data-theme=dark]) .award-home-card small{color:#405F4B}
+:root:not([data-theme=dark]) .award-illustration [fill="#193C33"]{fill:#E5EFDE}
+:root:not([data-theme=dark]) .award-illustration [fill="#D6C8AE"]{fill:#52765B}
+:root:not([data-theme=dark]) .award-illustration [fill="#D6C8AE55"]{fill:#92B19966}
+:root:not([data-theme=dark]) .award-illustration [fill="#D6C8AE22"]{fill:#92B19933}
+:root:not([data-theme=dark]) .award-illustration [fill="#D6C8AE12"],:root:not([data-theme=dark]) .award-illustration [fill="#D6C8AE0E"],:root:not([data-theme=dark]) .award-illustration [fill="#D6C8AE0F"]{fill:#92B19924}
+:root:not([data-theme=dark]) .award-illustration [fill="#AFC1A7"]{fill:#789A7B}
+:root:not([data-theme=dark]) .award-illustration [fill="#DDB96D"]{fill:#D1AE62;stroke:#987333}

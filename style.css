@@ -449,3 +449,6 @@ nav .symbol .motif{width:25px;height:25px}
 :root[data-theme=twilight] #season{opacity:.68}
 :root[data-theme=twilight] #toast{background:#A8BBAA;color:var(--ink);border:1px solid #829787}
 @media print{:root[data-theme=twilight] .anthology-cover{background:#193C33;color:#E4D8C2}:root[data-theme=twilight] .anthology-cover svg,:root[data-theme=twilight] .anthology-cover p{color:#D6C8AE}:root[data-theme=twilight] .anthology-cover small{color:#AFC1A7}:root[data-theme=twilight] .anthology-cover:before{border-color:#D6C8AE80}}
+
+/* Manual book pairing search */
+.pair-picker{padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:12px}.pair-picker h3{margin:0 0 8px}.pair-picker-selected{padding:8px 0;overflow-wrap:anywhere}.pair-picker-results{display:grid;gap:6px;margin-top:8px}.pair-picker-option{text-align:left;display:grid;gap:2px;white-space:normal;overflow-wrap:anywhere;width:100%;min-height:44px;padding:9px 12px}.pair-picker-option small,.pair-picker-selected small{display:block}.pair-picker-results:empty{display:none}
